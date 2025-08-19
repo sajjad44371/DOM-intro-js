@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Tour</title>
+
+    <style>
+        .bg-light{
+            background-color: lightcoral;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to JavaScript DOM</h1>
+    </header>
+    <main id="main-container">
+        <h1>JavaScript DOM</h1>
+
+        <ul id="skills">
+            <li>html</li>
+            <li>css</li>
+            <li>js</li>
+            <li>php</li>
+            <li>react.js</li>
+            <li>firebase</li>
+            <li>mongoDB</li>
+        </ul>
+
+        <h2>Changed Text</h2>
+        <p id="chng">I love Web Development</p>
+
+        <div class="country">
+            <ul>
+                <li>bangladesh</li>
+                <li>india</li>
+                <li>pakistan</li>
+                <li>russia</li>
+                <li>china</li>
+            </ul>
+        </div>
+    </main>
+
+    <script>
+        // console.log("Hello DOM!!!!");
+        // let listItems = document.getElementsByTagName("li");
+        // console.log(listItems);
+        // for(const li of listItems) {
+        //     console.log(li.innerText);
+        // }
+
+        // get h1 tags
+        // const allHeadings = document.getElementsByTagName("h1");
+        // for(const heading of allHeadings) {
+        //     console.log(heading.innerText);
+        // }
+
+        // change text by id name
+        // const changedId = document.getElementById("chng");
+        // changedId.innerText = "I love my family";
+
+        // get elements by class name 
+        // const countryList = document.getElementsByClassName("country");
+        // console.log(countryList);
+
+        // query selector all 
+        // const countryList = document.querySelectorAll(".country ul li");
+        // console.log(countryList);
+
+        //query selector
+        // const countryList = document.querySelector(".country ul li");
+        // console.log(countryList.innerText);
+
+        //create new element
+        // const newChild = document.createElement("li");
+        // newChild.innerText = "WordPress";
+
+        // const skillList = document.getElementById("skills");
+
+        // skillList.appendChild(newChild);
+    </script>
+    <script src="./js/append.js"></script>
+</body>
+</html>
